@@ -52,9 +52,9 @@
 
   #### 🔭 Latest releases I've contributed to
   
+  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0-rc.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0), today) - Production-Grade Container Scheduling and Management
   - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.21.0](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.21.0), 4 days ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
   - [kubernetes-sigs/inference-perf](https://github.com/kubernetes-sigs/inference-perf) ([v0.7.1](https://github.com/kubernetes-sigs/inference-perf/releases/tag/v0.7.1), 6 days ago) - GenAI inference performance benchmarking tool
-  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.35.11](https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11), 1 week ago) - Production-Grade Container Scheduling and Management
   - [apple/container](https://github.com/apple/container) ([1.7.1](https://github.com/apple/container/releases/tag/1.7.1), 4 weeks ago) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
   - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ([v0.9.1](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.1), 1 month ago) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
   - [kubernetes-sigs/dra-driver-nvidia-gpu](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu) ([v0.5.1](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu/releases/tag/v0.5.1), 1 month ago) - DRA Driver for NVIDIA GPUs
