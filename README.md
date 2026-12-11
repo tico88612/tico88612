@@ -26,7 +26,7 @@
 
   #### 👷 Check out what I'm currently working on
   
-  - [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) - Deploy a Production Ready Kubernetes Cluster (today)
+  - [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) - Deploy a Production Ready Kubernetes Cluster (1 day ago)
   - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling (2 weeks ago)
   - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. (1 month ago)
   - [kubernetes/test-infra](https://github.com/kubernetes/test-infra) - Test infrastructure for the Kubernetes project. (1 month ago)
@@ -52,12 +52,12 @@
 
   #### 🔭 Latest releases I've contributed to
   
-  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0-rc.1](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1), today) - Production-Grade Container Scheduling and Management
-  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.21.0](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.21.0), 1 week ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
+  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.21.1](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.21.1), 1 day ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
+  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0-rc.1](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1), 1 day ago) - Production-Grade Container Scheduling and Management
   - [kubernetes-sigs/inference-perf](https://github.com/kubernetes-sigs/inference-perf) ([v0.7.1](https://github.com/kubernetes-sigs/inference-perf/releases/tag/v0.7.1), 1 week ago) - GenAI inference performance benchmarking tool
   - [apple/container](https://github.com/apple/container) ([1.7.1](https://github.com/apple/container/releases/tag/1.7.1), 1 month ago) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
   - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ([v0.9.1](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.1), 1 month ago) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
-  - [kubernetes-sigs/dra-driver-nvidia-gpu](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu) ([v0.5.1](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu/releases/tag/v0.5.1), 1 month ago) - DRA Driver for NVIDIA GPUs
+  - [kubernetes-sigs/dra-driver-nvidia-gpu](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu) ([v0.5.1](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu/releases/tag/v0.5.1), 2 months ago) - DRA Driver for NVIDIA GPUs
   - [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) ([v2.32.0](https://github.com/kubernetes-sigs/kubespray/releases/tag/v2.32.0), 2 months ago) - Deploy a Production Ready Kubernetes Cluster
   - [kubernetes/website](https://github.com/kubernetes/website) ([snapshot-initial-v1.37](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.37), 3 months ago) - Kubernetes website and documentation repo: 
   - [kubernetes/sig-release](https://github.com/kubernetes/sig-release) ([v1.35-digital-artwork](https://github.com/kubernetes/sig-release/releases/tag/v1.35-digital-artwork), 1 year ago) - Repo for SIG release
@@ -65,7 +65,7 @@
 
   #### 🔨 My recent Pull Requests
   
-  - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13851) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (1 day ago)
+  - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13851) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (2 days ago)
   - [Update ChengHao&#39;s ambassador profile](https://github.com/cncf/people/pull/2023) on [cncf/people](https://github.com/cncf/people) (1 week ago)
   - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13791) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (2 weeks ago)
   - [Automated cherry pick of #143156: Fix TestEventSeries flaky only focus on testPod namespace](https://github.com/kubernetes/kubernetes/pull/144346) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (3 weeks ago)
