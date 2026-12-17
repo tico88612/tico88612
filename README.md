@@ -65,7 +65,7 @@
 
   #### 🔨 My recent Pull Requests
   
-  - [Cleanup test e2e instrumentation prometheus dependency](https://github.com/kubernetes/kubernetes/pull/145017) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (today)
+  - [Remove direct Prometheus imports from the instrumentation e2e](https://github.com/kubernetes/kubernetes/pull/145017) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (today)
   - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13851) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (1 week ago)
   - [Update ChengHao&#39;s ambassador profile](https://github.com/cncf/people/pull/2023) on [cncf/people](https://github.com/cncf/people) (2 weeks ago)
   - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13791) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (3 weeks ago)
