@@ -52,10 +52,10 @@
 
   #### 🔭 Latest releases I've contributed to
   
+  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.20.11](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.11), today) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
   - [kubernetes/website](https://github.com/kubernetes/website) ([snapshot-initial-v1.38](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38), 1 day ago) - Kubernetes website and documentation repo: 
   - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0), 1 day ago) - Production-Grade Container Scheduling and Management
   - [apple/container](https://github.com/apple/container) ([1.8.0](https://github.com/apple/container/releases/tag/1.8.0), 2 days ago) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
-  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.21.1](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.21.1), 1 week ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
   - [kubernetes-sigs/inference-perf](https://github.com/kubernetes-sigs/inference-perf) ([v0.7.1](https://github.com/kubernetes-sigs/inference-perf/releases/tag/v0.7.1), 2 weeks ago) - GenAI inference performance benchmarking tool
   - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ([v0.9.1](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.1), 1 month ago) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
   - [kubernetes-sigs/dra-driver-nvidia-gpu](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu) ([v0.5.1](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu/releases/tag/v0.5.1), 2 months ago) - DRA Driver for NVIDIA GPUs
