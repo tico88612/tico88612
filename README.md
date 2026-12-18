@@ -91,11 +91,11 @@
 
   #### 👯 Check out some of my recent followers
   
+  - [MatthewMacri](https://github.com/MatthewMacri)
   - [alfred141](https://github.com/alfred141)
   - [cryty13](https://github.com/cryty13)
   - [codewith0xm](https://github.com/codewith0xm)
   - [zffocussss](https://github.com/zffocussss)
-  - [ljluestc](https://github.com/ljluestc)
 </details>
 
 <a href="https://github.com/tico88612/devstats-card"><img src="https://devstats.me/?username=tico88612" /></a>
