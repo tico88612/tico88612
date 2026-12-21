@@ -78,7 +78,7 @@
 
   #### ⭐ Recent Stars
   
-  - [tisfeng/Easydict](https://github.com/tisfeng/Easydict) - 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.  (2 weeks ago)
+  - [tisfeng/Easydict](https://github.com/tisfeng/Easydict) - 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20&#43; 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support. (2 weeks ago)
   - [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) - Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion (3 weeks ago)
   - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on (4 months ago)
   - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local (4 months ago)
