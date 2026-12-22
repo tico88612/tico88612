@@ -26,8 +26,8 @@
 
   #### 👷 Check out what I'm currently working on
   
-  - [kubernetes/component-base](https://github.com/kubernetes/component-base) - Shared code for kubernetes core components (4 days ago)
-  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (4 days ago)
+  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (today)
+  - [kubernetes/component-base](https://github.com/kubernetes/component-base) - Shared code for kubernetes core components (5 days ago)
   - [cloud-native-taiwan/infra-labs-docs](https://github.com/cloud-native-taiwan/infra-labs-docs) - Documentation for Cloud Native Taiwan Infra Labs (1 week ago)
   - [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) - Deploy a Production Ready Kubernetes Cluster (1 week ago)
   - [cncf/people](https://github.com/cncf/people) - Stores the data that will populate the various people listings on cncf.io (3 weeks ago)
@@ -52,11 +52,11 @@
 
   #### 🔭 Latest releases I've contributed to
   
-  - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ([v0.9.2](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2), 3 days ago) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
-  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.20.11](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.11), 4 days ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
-  - [kubernetes/website](https://github.com/kubernetes/website) ([snapshot-initial-v1.38](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38), 5 days ago) - Kubernetes website and documentation repo: 
-  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0), 5 days ago) - Production-Grade Container Scheduling and Management
-  - [apple/container](https://github.com/apple/container) ([1.8.0](https://github.com/apple/container/releases/tag/1.8.0), 6 days ago) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
+  - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ([v0.9.2](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2), 4 days ago) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
+  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.20.11](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.11), 5 days ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
+  - [kubernetes/website](https://github.com/kubernetes/website) ([snapshot-initial-v1.38](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38), 6 days ago) - Kubernetes website and documentation repo: 
+  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0), 6 days ago) - Production-Grade Container Scheduling and Management
+  - [apple/container](https://github.com/apple/container) ([1.8.0](https://github.com/apple/container/releases/tag/1.8.0), 1 week ago) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
   - [kubernetes-sigs/inference-perf](https://github.com/kubernetes-sigs/inference-perf) ([v0.7.1](https://github.com/kubernetes-sigs/inference-perf/releases/tag/v0.7.1), 3 weeks ago) - GenAI inference performance benchmarking tool
   - [kubernetes-sigs/dra-driver-nvidia-gpu](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu) ([v0.5.1](https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu/releases/tag/v0.5.1), 2 months ago) - DRA Driver for NVIDIA GPUs
   - [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) ([v2.32.0](https://github.com/kubernetes-sigs/kubespray/releases/tag/v2.32.0), 3 months ago) - Deploy a Production Ready Kubernetes Cluster
@@ -65,7 +65,9 @@
 
   #### 🔨 My recent Pull Requests
   
-  - [Remove direct Prometheus imports from the instrumentation e2e](https://github.com/kubernetes/kubernetes/pull/145017) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (4 days ago)
+  - [controlplane: pass context to Kubernetes Service lease storage](https://github.com/kubernetes/kubernetes/pull/145253) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (today)
+  - [Revert &#34;cri-api: drop obsolete code for Go &lt; 1.27&#34;](https://github.com/kubernetes/kubernetes/pull/145250) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (today)
+  - [Remove direct Prometheus imports from the instrumentation e2e](https://github.com/kubernetes/kubernetes/pull/145017) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (5 days ago)
   - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13851) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (1 week ago)
   - [Update ChengHao&#39;s ambassador profile](https://github.com/cncf/people/pull/2023) on [cncf/people](https://github.com/cncf/people) (3 weeks ago)
   - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13791) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (3 weeks ago)
@@ -73,8 +75,6 @@
   - [Automated cherry pick of #143156: Fix TestEventSeries flaky only focus on testPod namespace](https://github.com/kubernetes/kubernetes/pull/144345) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (1 month ago)
   - [Automated cherry pick of #143156: Fix TestEventSeries flaky only focus on testPod namespace](https://github.com/kubernetes/kubernetes/pull/144344) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (1 month ago)
   - [Fix: update command line flag in pflag v1.1.0](https://github.com/kubernetes-sigs/metrics-server/pull/1938) on [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) (1 month ago)
-  - [client-go: add more labels for improving observability rest_client_request](https://github.com/kubernetes/kubernetes/pull/143757) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (1 month ago)
-  - [Increase metrics-server presubmits verify job memory to 6Gi](https://github.com/kubernetes/test-infra/pull/38219) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 month ago)
 
   #### ⭐ Recent Stars
   
