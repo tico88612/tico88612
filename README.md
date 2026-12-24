@@ -26,12 +26,12 @@
 
   #### 👷 Check out what I'm currently working on
   
-  - [tico88612/dotfiles](https://github.com/tico88612/dotfiles) - Cross-platform dotfiles for macOS and Linux, managed with chezmoi. (today)
-  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (1 day ago)
-  - [kubernetes/cri-api](https://github.com/kubernetes/cri-api) - Container Runtime Interface (CRI) – a plugin interface which enables kubelet to use a wide variety of container runtimes. (1 day ago)
-  - [kubernetes/component-base](https://github.com/kubernetes/component-base) - Shared code for kubernetes core components (6 days ago)
+  - [tico88612/dotfiles](https://github.com/tico88612/dotfiles) - Cross-platform dotfiles for macOS and Linux, managed with chezmoi. (1 day ago)
+  - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (2 days ago)
+  - [kubernetes/cri-api](https://github.com/kubernetes/cri-api) - Container Runtime Interface (CRI) – a plugin interface which enables kubelet to use a wide variety of container runtimes. (2 days ago)
+  - [kubernetes/component-base](https://github.com/kubernetes/component-base) - Shared code for kubernetes core components (1 week ago)
   - [cloud-native-taiwan/infra-labs-docs](https://github.com/cloud-native-taiwan/infra-labs-docs) - Documentation for Cloud Native Taiwan Infra Labs (1 week ago)
-  - [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) - Deploy a Production Ready Kubernetes Cluster (1 week ago)
+  - [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) - Deploy a Production Ready Kubernetes Cluster (2 weeks ago)
   - [cncf/people](https://github.com/cncf/people) - Stores the data that will populate the various people listings on cncf.io (3 weeks ago)
   - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling (4 weeks ago)
   - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. (1 month ago)
@@ -52,8 +52,8 @@
 
   #### 🔭 Latest releases I've contributed to
   
-  - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ([v0.9.2](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2), 5 days ago) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
-  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.20.11](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.11), 6 days ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
+  - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ([v0.9.2](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2), 6 days ago) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
+  - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) ([v0.20.11](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.20.11), 1 week ago) - :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
   - [kubernetes/website](https://github.com/kubernetes/website) ([snapshot-initial-v1.38](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38), 1 week ago) - Kubernetes website and documentation repo: 
   - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0), 1 week ago) - Production-Grade Container Scheduling and Management
   - [apple/container](https://github.com/apple/container) ([1.8.0](https://github.com/apple/container/releases/tag/1.8.0), 1 week ago) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
@@ -65,9 +65,9 @@
 
   #### 🔨 My recent Pull Requests
   
-  - [controlplane: pass context to Kubernetes Service lease storage](https://github.com/kubernetes/kubernetes/pull/145253) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (1 day ago)
-  - [Revert &#34;cri-api: drop obsolete code for Go &lt; 1.27&#34;](https://github.com/kubernetes/kubernetes/pull/145250) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (1 day ago)
-  - [Remove direct Prometheus imports from the instrumentation e2e](https://github.com/kubernetes/kubernetes/pull/145017) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (6 days ago)
+  - [controlplane: pass context to Kubernetes Service lease storage](https://github.com/kubernetes/kubernetes/pull/145253) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (2 days ago)
+  - [Revert &#34;cri-api: drop obsolete code for Go &lt; 1.27&#34;](https://github.com/kubernetes/kubernetes/pull/145250) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (2 days ago)
+  - [Remove direct Prometheus imports from the instrumentation e2e](https://github.com/kubernetes/kubernetes/pull/145017) on [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (1 week ago)
   - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13851) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (2 weeks ago)
   - [Update ChengHao&#39;s ambassador profile](https://github.com/cncf/people/pull/2023) on [cncf/people](https://github.com/cncf/people) (3 weeks ago)
   - [Patch versions updates](https://github.com/kubernetes-sigs/kubespray/pull/13791) on [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) (4 weeks ago)
@@ -78,7 +78,7 @@
 
   #### ⭐ Recent Stars
   
-  - [tisfeng/Easydict](https://github.com/tisfeng/Easydict) - 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20&#43; 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support. (2 weeks ago)
+  - [tisfeng/Easydict](https://github.com/tisfeng/Easydict) - 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20&#43; 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support. (3 weeks ago)
   - [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) - Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion (3 weeks ago)
   - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on (4 months ago)
   - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local (4 months ago)
